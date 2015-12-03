@@ -99,3 +99,13 @@ Modem commands:
 > AT+POWER
 +POWER: 14dBm
 ```
+
+Git cheats:
+
+```
+git remote add upstream https://github.com/feilipu/IDIoT-Telstra-Challenge.git
+git fetch upstream
+git checkout master
+git rebase upstream/master
+git push -f origin master
+```
