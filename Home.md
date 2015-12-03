@@ -3,6 +3,16 @@ Welcome to the IDIoT-Telstra-Challenge wiki!
 URL for the Semtech 1276 LoRa Modem.
 [Semtech 1276 LoRa Modem](http://www.semtech.com/images/datasheet/sx1276_77_78_79.pdf)
 
+[LoRaWAN Specification](https://www.lora-alliance.org/portals/0/specs/LoRaWAN%20Specification%201R0.pdf)
+
+[RisingHF](http://www.risinghf.com/) RHF76-052:
+- 1.45uA sleep current in WOR mode
+- 160dB. -140dBm sensitivity. 20dBm Output power
+- Dual band, 434/470MHz and 868/915MHz
+- SPI/USART/I2C/USB
+- 2 x ADC
+- 10 x GPIOs
+- Size: 23mm x 28mm with 33 pin SMT package
 
 Modem commands:
 ```
